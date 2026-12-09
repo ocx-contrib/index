@@ -10,11 +10,47 @@
   "status": "active",
   "deprecated_message": null,
   "created": "2026-12-09",
-  "desc": null,
+  "desc": {
+    "digest": "sha256:fd4f300bf15225f7065d8a4943627289639aebaf5641a8de9b5420a762ed634e",
+    "title": "ccache-storage-http",
+    "description": "ccache remote storage helper for HTTP and HTTPS cache servers",
+    "keywords": [
+      "ccache",
+      "compiler-cache",
+      "remote-storage",
+      "storage-helper",
+      "http",
+      "https",
+      "go"
+    ],
+    "readme": "sha256:eed1b3c1a37ea5f5d31b88ce922e9e921d2095eb6093b2f810bfc5a34563350b",
+    "logo": "sha256:5c5370ded30c8e7747e230c23d90bffb610af87b438f5a981f2b88a2a95c4689"
+  },
   "upstream": {
     "org": "ccache",
     "repository_url": "https://github.com/ccache/ccache-storage-http-go",
     "disclaimer": "Unaffiliated mirror. ccache-storage-http-go is a project of the ccache authors; this OCX package republishes upstream release binaries and is not endorsed by them."
   },
-  "tags": {}
+  "tags": {
+    "0.10.1_20261209": {
+      "content": "sha256:f38e1b699b02b110bf1832eeee2d024c405cf1043ab4a544dab310115d2efd5c",
+      "observed": "2026-12-09T22:02:04Z"
+    },
+    "0.10.1": {
+      "content": "sha256:f38e1b699b02b110bf1832eeee2d024c405cf1043ab4a544dab310115d2efd5c",
+      "observed": "2026-12-09T22:02:04Z"
+    },
+    "0.10": {
+      "content": "sha256:f38e1b699b02b110bf1832eeee2d024c405cf1043ab4a544dab310115d2efd5c",
+      "observed": "2026-12-09T22:02:04Z"
+    },
+    "0": {
+      "content": "sha256:f38e1b699b02b110bf1832eeee2d024c405cf1043ab4a544dab310115d2efd5c",
+      "observed": "2026-12-09T22:02:04Z"
+    },
+    "latest": {
+      "content": "sha256:f38e1b699b02b110bf1832eeee2d024c405cf1043ab4a544dab310115d2efd5c",
+      "observed": "2026-12-09T22:02:04Z"
+    }
+  }
 }
