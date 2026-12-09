@@ -10,11 +10,46 @@
   "status": "active",
   "deprecated_message": null,
   "created": "2026-12-09",
-  "desc": null,
+  "desc": {
+    "digest": "sha256:f9e070ccf5eec0cc9725ea9d1f6b4d0cd62c856c824b16d9511950e05c4828dd",
+    "title": "ccache-storage-redis",
+    "description": "ccache remote storage helper for Redis servers",
+    "keywords": [
+      "ccache",
+      "compiler-cache",
+      "remote-storage",
+      "storage-helper",
+      "redis",
+      "go"
+    ],
+    "readme": "sha256:1a493b74dee872254a9c19d69c2399e61f1f0a769684076f4ad3289e6861ab1b",
+    "logo": "sha256:5c5370ded30c8e7747e230c23d90bffb610af87b438f5a981f2b88a2a95c4689"
+  },
   "upstream": {
     "org": "ccache",
     "repository_url": "https://github.com/ccache/ccache-storage-redis",
     "disclaimer": "Unaffiliated mirror. ccache-storage-redis is a project of the ccache authors; this OCX package republishes upstream release binaries and is not endorsed by them."
   },
-  "tags": {}
+  "tags": {
+    "0.2.1_20261209": {
+      "content": "sha256:fe778dfa9a91a9a0ed383eda2356bc072ff07c15400c8d9dda431bd40149f1ee",
+      "observed": "2026-12-09T22:02:01Z"
+    },
+    "0.2.1": {
+      "content": "sha256:fe778dfa9a91a9a0ed383eda2356bc072ff07c15400c8d9dda431bd40149f1ee",
+      "observed": "2026-12-09T22:02:01Z"
+    },
+    "0.2": {
+      "content": "sha256:fe778dfa9a91a9a0ed383eda2356bc072ff07c15400c8d9dda431bd40149f1ee",
+      "observed": "2026-12-09T22:02:01Z"
+    },
+    "0": {
+      "content": "sha256:fe778dfa9a91a9a0ed383eda2356bc072ff07c15400c8d9dda431bd40149f1ee",
+      "observed": "2026-12-09T22:02:01Z"
+    },
+    "latest": {
+      "content": "sha256:fe778dfa9a91a9a0ed383eda2356bc072ff07c15400c8d9dda431bd40149f1ee",
+      "observed": "2026-12-09T22:02:01Z"
+    }
+  }
 }
