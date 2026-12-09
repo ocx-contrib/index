@@ -10,11 +10,56 @@
   "status": "active",
   "deprecated_message": null,
   "created": "2026-12-09",
-  "desc": null,
+  "desc": {
+    "digest": "sha256:b63a6cb1f152cbc0077569ec6a5df619a73ab87409ba2cd3202286cf93a14b81",
+    "title": "ccache-storage-oci-os",
+    "description": "ccache remote storage helper for Oracle Cloud (OCI) Object Storage",
+    "keywords": [
+      "ccache",
+      "compiler-cache",
+      "remote-storage",
+      "storage-helper",
+      "oci",
+      "oracle-cloud",
+      "object-storage",
+      "go"
+    ],
+    "readme": "sha256:2989f67db4eddc33c40a5f706e7efa64121f235bca5660d10c8041d1577dddb3",
+    "logo": "sha256:5c5370ded30c8e7747e230c23d90bffb610af87b438f5a981f2b88a2a95c4689"
+  },
   "upstream": {
     "org": "ccache",
     "repository_url": "https://github.com/ccache/ccache-storage-oci-os",
     "disclaimer": "Unaffiliated mirror. ccache-storage-oci-os is a project of the ccache authors; this OCX package republishes upstream release binaries and is not endorsed by them."
   },
-  "tags": {}
+  "tags": {
+    "0.1.1_20261209": {
+      "content": "sha256:449023743e46db6d0f9f437e7185a5f7b1d7d674aa4443d6f07001bb2e3bed9f",
+      "observed": "2026-12-09T22:02:05Z"
+    },
+    "0.1.1": {
+      "content": "sha256:449023743e46db6d0f9f437e7185a5f7b1d7d674aa4443d6f07001bb2e3bed9f",
+      "observed": "2026-12-09T22:02:05Z"
+    },
+    "0.1": {
+      "content": "sha256:a2b4e1b4b548f349eb09aa913034edfbce498a32fe9cc087e72b22b6ded354e9",
+      "observed": "2026-12-09T22:02:05Z"
+    },
+    "0": {
+      "content": "sha256:a2b4e1b4b548f349eb09aa913034edfbce498a32fe9cc087e72b22b6ded354e9",
+      "observed": "2026-12-09T22:02:05Z"
+    },
+    "latest": {
+      "content": "sha256:a2b4e1b4b548f349eb09aa913034edfbce498a32fe9cc087e72b22b6ded354e9",
+      "observed": "2026-12-09T22:02:05Z"
+    },
+    "0.1.2_20261209": {
+      "content": "sha256:a2b4e1b4b548f349eb09aa913034edfbce498a32fe9cc087e72b22b6ded354e9",
+      "observed": "2026-12-09T22:02:05Z"
+    },
+    "0.1.2": {
+      "content": "sha256:a2b4e1b4b548f349eb09aa913034edfbce498a32fe9cc087e72b22b6ded354e9",
+      "observed": "2026-12-09T22:02:05Z"
+    }
+  }
 }
