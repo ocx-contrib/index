@@ -11,7 +11,7 @@
   "deprecated_message": null,
   "created": "2026-10-29",
   "desc": {
-    "digest": "sha256:e68cc2112732cd1dacac8b0c6839fb7d93303307c2e3efc51853a7422dffb7b9",
+    "digest": "sha256:a8bfe02282557793d775faba85a5705f2d1d6699a053df23ada7fe264a53f478",
     "title": "Parbake",
     "description": "Run macOS guests as containers with Apple container on Apple silicon.",
     "keywords": [
@@ -21,7 +21,7 @@
       "apple-silicon",
       "ci"
     ],
-    "readme": "sha256:c55f94353b4a2b38f51aace9539b0369699979413a76e0e9fad5af696697748c",
+    "readme": "sha256:42e2c340503f07f7c82b0a54ac9025b867c32a36d2f1abdad5d19b630573ee37",
     "logo": "sha256:789b9545720883ec1528a4c9beb8caa605030f0d40d9b2d28c41a79956bb6601"
   },
   "tags": {
@@ -34,24 +34,28 @@
       "observed": "2026-10-30T07:32:31Z"
     },
     "0": {
-      "content": "sha256:ed234cdc9b8ea098550cc543b9e791940fca83858ec385d1209889393065b407",
-      "observed": "2026-11-17T20:37:07Z"
+      "content": "sha256:32ef9c3e28b0ff3650a3d7507cd12427967e36d36ec4203f8b054b11e24e4d4e",
+      "observed": "2026-12-09T21:23:13Z"
     },
     "latest": {
-      "content": "sha256:ed234cdc9b8ea098550cc543b9e791940fca83858ec385d1209889393065b407",
-      "observed": "2026-11-17T20:37:07Z"
+      "content": "sha256:32ef9c3e28b0ff3650a3d7507cd12427967e36d36ec4203f8b054b11e24e4d4e",
+      "observed": "2026-12-09T21:23:13Z"
     },
     "0.2.0": {
       "content": "sha256:35b8d11fb1864ab9446b60eabd55f3ace59155fc3656a3b2c3e21a0ca287f360",
       "observed": "2026-11-05T19:21:23Z"
     },
     "0.2": {
-      "content": "sha256:ed234cdc9b8ea098550cc543b9e791940fca83858ec385d1209889393065b407",
-      "observed": "2026-11-17T20:37:07Z"
+      "content": "sha256:32ef9c3e28b0ff3650a3d7507cd12427967e36d36ec4203f8b054b11e24e4d4e",
+      "observed": "2026-12-09T21:23:13Z"
     },
     "0.2.1": {
       "content": "sha256:ed234cdc9b8ea098550cc543b9e791940fca83858ec385d1209889393065b407",
       "observed": "2026-11-17T20:37:07Z"
+    },
+    "0.2.2": {
+      "content": "sha256:32ef9c3e28b0ff3650a3d7507cd12427967e36d36ec4203f8b054b11e24e4d4e",
+      "observed": "2026-12-09T21:23:13Z"
     }
   }
 }
