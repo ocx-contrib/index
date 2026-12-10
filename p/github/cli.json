@@ -512,6 +512,10 @@
     "2.106.1": {
       "content": "sha256:f2f6462a86500bcf0120ab800ee56729388415407b2fffd7fa646d366e04aab7",
       "observed": "2026-12-04T07:57:56Z"
+    },
+    "2.107.0_20261210": {
+      "content": "sha256:2c6a777cf010b3aff61f3a2da89f84450cfd99c6d46bd880ecc6356ce235d4c9",
+      "observed": "2026-12-10T22:53:20Z"
     }
   }
 }
