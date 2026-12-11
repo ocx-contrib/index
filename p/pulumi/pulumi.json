@@ -11,7 +11,7 @@
   "deprecated_message": null,
   "created": "2026-08-04",
   "desc": {
-    "digest": "sha256:aabc18082ec808f774825495cba058abe49edb2284a0fcfd0c6726394bed37b0",
+    "digest": "sha256:7c4aa9a0ad7f03f77a38ca15fb60deb5f420d6b5c49bca74a4ba84f856e6a602",
     "title": "pulumi",
     "description": "Infrastructure as Code in TypeScript, Python, Go, C#, Java or YAML \u2014 define cloud resources in a real programming language and preview, deploy and destroy them",
     "keywords": [
@@ -28,7 +28,7 @@
       "cli",
       "go"
     ],
-    "readme": "sha256:f53546d520e9b4d2a92544f3b47e6783d11d4f2e4a601b641eaa405bc3af6a9e",
+    "readme": "sha256:fb8cd249c38a27c0d4492ededbe43c5fb4f065395e3135d0ebf1215f52843642",
     "logo": "sha256:1b5b2b58fff08dc0355c926113065b7ef862e389076f2186eafb52af65ab4505"
   },
   "upstream": {
@@ -50,12 +50,12 @@
       "observed": "2026-08-04T05:29:41Z"
     },
     "3": {
-      "content": "sha256:22ea515b81e057e393f771055b5d1b88702a60dfdb7902a2bfd18cd798f75069",
-      "observed": "2026-12-03T13:22:49Z"
+      "content": "sha256:989da0d6dec8881aba2d71a88394a4e6567aa53a4acf8da63a48fa754929cbce",
+      "observed": "2026-12-11T08:56:06Z"
     },
     "latest": {
-      "content": "sha256:22ea515b81e057e393f771055b5d1b88702a60dfdb7902a2bfd18cd798f75069",
-      "observed": "2026-12-03T13:22:49Z"
+      "content": "sha256:989da0d6dec8881aba2d71a88394a4e6567aa53a4acf8da63a48fa754929cbce",
+      "observed": "2026-12-11T08:56:06Z"
     },
     "3.254.0_20260804": {
       "content": "sha256:ce483f782070b833124b7d8216a759d84e538b9070f9dfa98d37c4f2a328526c",
@@ -384,6 +384,18 @@
     "3.280.0_20261210": {
       "content": "sha256:616ae4321a74dad83bf24efc130b88bb47d0063bedab2d220182bc156dfa573f",
       "observed": "2026-12-10T21:00:40Z"
+    },
+    "3.280.0_20261211": {
+      "content": "sha256:76d9ebd670a46d5b7cf7262e51d5a29fff09eb91b1119071bc23c27aadf71b74",
+      "observed": "2026-12-11T08:56:06Z"
+    },
+    "3.280.0": {
+      "content": "sha256:76d9ebd670a46d5b7cf7262e51d5a29fff09eb91b1119071bc23c27aadf71b74",
+      "observed": "2026-12-11T08:56:06Z"
+    },
+    "3.280": {
+      "content": "sha256:76d9ebd670a46d5b7cf7262e51d5a29fff09eb91b1119071bc23c27aadf71b74",
+      "observed": "2026-12-11T08:56:06Z"
     }
   }
 }
