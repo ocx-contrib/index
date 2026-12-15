@@ -1,0 +1,15 @@
+{
+  "name": "ocx.sh/ocx/sdkgen",
+  "repository": "oci://ghcr.io/ocx-sh/ocx/sdkgen",
+  "owners": [
+    {
+      "login": "ocx-bot",
+      "id": 309019509
+    }
+  ],
+  "status": "active",
+  "deprecated_message": null,
+  "created": "2026-12-15",
+  "desc": null,
+  "tags": {}
+}
