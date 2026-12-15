@@ -415,6 +415,10 @@
     "1.52": {
       "content": "sha256:05eb54e81382b97cda93630570de0c783a61362b74601661e16c36fd46e3b579",
       "observed": "2026-12-08T02:52:16Z"
+    },
+    "1.53.0_20261215": {
+      "content": "sha256:0e2b93690c861f49cbca27930be363fc8a0bb0b1fc80a3e9f4cf1d2fcc99ead9",
+      "observed": "2026-12-15T14:53:58Z"
     }
   }
 }
