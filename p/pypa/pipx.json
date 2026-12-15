@@ -46,12 +46,12 @@
       "observed": "2026-10-23T08:22:56Z"
     },
     "1": {
-      "content": "sha256:0cde306e19754b7f5f56f4fd668f1c978141a453c58581d2915ab8fec1e92a7f",
-      "observed": "2026-12-13T05:17:00Z"
+      "content": "sha256:2d44e5668aada5254a866d6b72dc07fdea2b9b7ea75df1670687fc06f0cfe8d8",
+      "observed": "2026-12-15T14:54:04Z"
     },
     "latest": {
-      "content": "sha256:0cde306e19754b7f5f56f4fd668f1c978141a453c58581d2915ab8fec1e92a7f",
-      "observed": "2026-12-13T05:17:00Z"
+      "content": "sha256:2d44e5668aada5254a866d6b72dc07fdea2b9b7ea75df1670687fc06f0cfe8d8",
+      "observed": "2026-12-15T14:54:04Z"
     },
     "1.17.13_20261023": {
       "content": "sha256:bd9885f98be48dc3a1acedc8ee413d4806f82b8a4395c56fe0d1ad442ada28b2",
@@ -446,8 +446,8 @@
       "observed": "2026-12-12T10:11:13Z"
     },
     "1.21": {
-      "content": "sha256:0cde306e19754b7f5f56f4fd668f1c978141a453c58581d2915ab8fec1e92a7f",
-      "observed": "2026-12-13T05:17:00Z"
+      "content": "sha256:2d44e5668aada5254a866d6b72dc07fdea2b9b7ea75df1670687fc06f0cfe8d8",
+      "observed": "2026-12-15T14:54:04Z"
     },
     "1.21.1_20261212": {
       "content": "sha256:14c4457d2bec02c0fb32827987c2b0d8cdebb93b559df29ce31908b3bea7c5e3",
@@ -476,6 +476,22 @@
     "1.21.4_20261214": {
       "content": "sha256:93c4bf358047a9e7434859b2061ce35448efdf33e3439a90030979084ed85a33",
       "observed": "2026-12-14T15:56:13Z"
+    },
+    "1.21.4_20261215": {
+      "content": "sha256:f6237f9e50aeff9290d7b786479adba5b2f7115b7555b6c7b0c61c83231a1d60",
+      "observed": "2026-12-15T14:54:04Z"
+    },
+    "1.21.4": {
+      "content": "sha256:f6237f9e50aeff9290d7b786479adba5b2f7115b7555b6c7b0c61c83231a1d60",
+      "observed": "2026-12-15T14:54:04Z"
+    },
+    "1.21.5_20261215": {
+      "content": "sha256:2d44e5668aada5254a866d6b72dc07fdea2b9b7ea75df1670687fc06f0cfe8d8",
+      "observed": "2026-12-15T14:54:04Z"
+    },
+    "1.21.5": {
+      "content": "sha256:2d44e5668aada5254a866d6b72dc07fdea2b9b7ea75df1670687fc06f0cfe8d8",
+      "observed": "2026-12-15T14:54:04Z"
     }
   }
 }
