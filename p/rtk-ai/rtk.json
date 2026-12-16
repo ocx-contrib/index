@@ -227,6 +227,10 @@
     "1.3": {
       "content": "sha256:62fc9dd5ed144924d32a0efb6d82ae39ef715caf9d59542f27f14fef89f298e1",
       "observed": "2026-12-01T07:19:22Z"
+    },
+    "1.4.0": {
+      "content": "sha256:72740a15b346637611b6e7f09264807eb55f5e959c6acda040a07d05005f65ab",
+      "observed": "2026-12-16T20:06:42Z"
     }
   }
 }
