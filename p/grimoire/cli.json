@@ -195,8 +195,13 @@
       "ephemeral": true
     },
     "0.17.2-canary": {
-      "content": "sha256:d82f4c829903e6f5deaa3dce062b30be7f75b45d2b5ba4ec724a3297494127c2",
-      "observed": "2026-12-13T17:36:04Z",
+      "content": "sha256:daccc7c345a2cabce30147508663016cacfdc65c8b30a2b69faf3a502f5e5f9b",
+      "observed": "2026-12-17T21:45:12Z",
+      "ephemeral": true
+    },
+    "0.17.2-canary_20261217214323": {
+      "content": "sha256:daccc7c345a2cabce30147508663016cacfdc65c8b30a2b69faf3a502f5e5f9b",
+      "observed": "2026-12-17T21:45:12Z",
       "ephemeral": true
     }
   }
