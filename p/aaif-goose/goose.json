@@ -47,12 +47,12 @@
       "observed": "2026-12-10T16:32:20Z"
     },
     "1": {
-      "content": "sha256:308aeb1f39c6e6cf9c3dab7a0e3b92f0f5d3ea276cbeac6e7765cd3e39403c3c",
-      "observed": "2026-12-10T16:32:20Z"
+      "content": "sha256:238b5c19e7da4c898c027a0ed5f042e6f864a74667c061f19a1e9f19149a8d1c",
+      "observed": "2026-12-18T05:17:02Z"
     },
     "latest": {
-      "content": "sha256:308aeb1f39c6e6cf9c3dab7a0e3b92f0f5d3ea276cbeac6e7765cd3e39403c3c",
-      "observed": "2026-12-10T16:32:20Z"
+      "content": "sha256:238b5c19e7da4c898c027a0ed5f042e6f864a74667c061f19a1e9f19149a8d1c",
+      "observed": "2026-12-18T05:17:02Z"
     },
     "1.60.2_20261210": {
       "content": "sha256:32e0f08f0b5c9d1a042f1eff5118e1678c64a3f5e21ea715cb570f47cfa5d9b4",
@@ -93,6 +93,38 @@
     "1.62": {
       "content": "sha256:308aeb1f39c6e6cf9c3dab7a0e3b92f0f5d3ea276cbeac6e7765cd3e39403c3c",
       "observed": "2026-12-10T16:32:20Z"
+    },
+    "1.60.0_20261218": {
+      "content": "sha256:9cf4f393ce7692c554c1a89c381d4b1a4623df7ea340d6fc2e23f68738490493",
+      "observed": "2026-12-18T05:17:02Z"
+    },
+    "1.60.0": {
+      "content": "sha256:9cf4f393ce7692c554c1a89c381d4b1a4623df7ea340d6fc2e23f68738490493",
+      "observed": "2026-12-18T05:17:02Z"
+    },
+    "1.63.0_20261218": {
+      "content": "sha256:97a65f46f3e80022c51572f9e46f2cb6aad3e8cd186fa286511358bb066a41ca",
+      "observed": "2026-12-18T05:17:02Z"
+    },
+    "1.63.0": {
+      "content": "sha256:97a65f46f3e80022c51572f9e46f2cb6aad3e8cd186fa286511358bb066a41ca",
+      "observed": "2026-12-18T05:17:02Z"
+    },
+    "1.63": {
+      "content": "sha256:97a65f46f3e80022c51572f9e46f2cb6aad3e8cd186fa286511358bb066a41ca",
+      "observed": "2026-12-18T05:17:02Z"
+    },
+    "1.64.0_20261218": {
+      "content": "sha256:238b5c19e7da4c898c027a0ed5f042e6f864a74667c061f19a1e9f19149a8d1c",
+      "observed": "2026-12-18T05:17:02Z"
+    },
+    "1.64.0": {
+      "content": "sha256:238b5c19e7da4c898c027a0ed5f042e6f864a74667c061f19a1e9f19149a8d1c",
+      "observed": "2026-12-18T05:17:02Z"
+    },
+    "1.64": {
+      "content": "sha256:238b5c19e7da4c898c027a0ed5f042e6f864a74667c061f19a1e9f19149a8d1c",
+      "observed": "2026-12-18T05:17:02Z"
     }
   }
 }
