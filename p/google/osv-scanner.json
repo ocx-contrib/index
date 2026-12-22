@@ -172,6 +172,10 @@
     "2.8": {
       "content": "sha256:b7b11915295a7ce24b1eeec6fa462e9d9442a23fba99cc7efbd5abae0f794678",
       "observed": "2026-12-17T11:49:08Z"
+    },
+    "2.8.1": {
+      "content": "sha256:df7cd4a7603ba7787da8c3ff6450ec4f166d43f4487d47c57bdde35813515d73",
+      "observed": "2026-12-22T12:59:30Z"
     }
   }
 }
