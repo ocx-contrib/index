@@ -110,6 +110,10 @@
     "2.9.9": {
       "content": "sha256:f3f07ca7c50023f714bbf164f8e2c5079bf7cf27d1685afa711f87494fa4cc11",
       "observed": "2026-12-10T01:11:37Z"
+    },
+    "2.9.10_20261222": {
+      "content": "sha256:3fe0ece285f991e67ca259c8c493e5a9d2699649cf2985fa1ea7e3c7c1bad300",
+      "observed": "2026-12-22T21:55:52Z"
     }
   }
 }
