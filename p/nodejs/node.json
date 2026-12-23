@@ -11,7 +11,7 @@
   "deprecated_message": null,
   "created": "2026-08-02",
   "desc": {
-    "digest": "sha256:6a2da7328e4e4135738379ea54295ef43d5e020c1a05b0733c58f50ed9e75bfb",
+    "digest": "sha256:b3ef36a280b8717267afd6445af308f035aacac2b1d2e38a42aeef0ca42e198f",
     "title": "Node.js",
     "description": "JavaScript runtime built on Chrome's V8 JavaScript engine",
     "keywords": [
@@ -22,7 +22,7 @@
       "runtime",
       "v8"
     ],
-    "readme": "sha256:36888fdca6c4965c8cf841e2abbbd9d839c25286f5091ff698a46b7e5715ff89",
+    "readme": "sha256:431b79c839341829f7c1a75bcf0392928083618421cb56262b2f8739faf657b8",
     "logo": "sha256:8e8a0d3d42e9d8f8f4b7670277258aced845af35bd1917c851c3b5d72baaa398"
   },
   "upstream": {
