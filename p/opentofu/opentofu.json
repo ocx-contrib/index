@@ -45,16 +45,16 @@
       "observed": "2026-08-04T07:22:42Z"
     },
     "1.12": {
-      "content": "sha256:a083208c2bdea93a9d73c40d8995e64599a395b80c1e4f97d72c205537b8cfd2",
-      "observed": "2026-12-17T20:03:04Z"
+      "content": "sha256:c7f57735449f4db9dacc54b60463fb3e4d3ad979fc44e07f76b61b2a7aad1240",
+      "observed": "2026-12-23T01:45:32Z"
     },
     "1": {
-      "content": "sha256:77619170b9344be5a1a0ce1d4436c1b87a5ce86b2b7da77ea876f74872b1345b",
-      "observed": "2026-12-17T20:03:04Z"
+      "content": "sha256:c7c02c6a19fc18215196ea0bb320c840e300860603d03b465c328b54d4118776",
+      "observed": "2026-12-23T01:45:32Z"
     },
     "latest": {
-      "content": "sha256:77619170b9344be5a1a0ce1d4436c1b87a5ce86b2b7da77ea876f74872b1345b",
-      "observed": "2026-12-17T20:03:04Z"
+      "content": "sha256:c7c02c6a19fc18215196ea0bb320c840e300860603d03b465c328b54d4118776",
+      "observed": "2026-12-23T01:45:32Z"
     },
     "1.12.2_20260804": {
       "content": "sha256:5ea931ec3bde5e6a19153f5a9bf45edbd860e3d0c1f0aa028304229f9309d4b8",
@@ -329,8 +329,8 @@
       "observed": "2026-09-30T20:14:40Z"
     },
     "1.13": {
-      "content": "sha256:77619170b9344be5a1a0ce1d4436c1b87a5ce86b2b7da77ea876f74872b1345b",
-      "observed": "2026-12-17T20:03:04Z"
+      "content": "sha256:c7c02c6a19fc18215196ea0bb320c840e300860603d03b465c328b54d4118776",
+      "observed": "2026-12-23T01:45:32Z"
     },
     "1.12.7_20261001": {
       "content": "sha256:016181cbe65366e9916a320b52106837ada8ec0e42b0d73396ea94d1ecb72a88",
@@ -451,6 +451,22 @@
     "1.13.13_20261222": {
       "content": "sha256:1fd18063b1ff2080ec1703e431095f70f9591a13e87f6bae5d74ee33fa383de0",
       "observed": "2026-12-22T21:15:38Z"
+    },
+    "1.12.15_20261223": {
+      "content": "sha256:c7f57735449f4db9dacc54b60463fb3e4d3ad979fc44e07f76b61b2a7aad1240",
+      "observed": "2026-12-23T01:45:32Z"
+    },
+    "1.12.15": {
+      "content": "sha256:c7f57735449f4db9dacc54b60463fb3e4d3ad979fc44e07f76b61b2a7aad1240",
+      "observed": "2026-12-23T01:45:32Z"
+    },
+    "1.13.13_20261223": {
+      "content": "sha256:c7c02c6a19fc18215196ea0bb320c840e300860603d03b465c328b54d4118776",
+      "observed": "2026-12-23T01:45:32Z"
+    },
+    "1.13.13": {
+      "content": "sha256:c7c02c6a19fc18215196ea0bb320c840e300860603d03b465c328b54d4118776",
+      "observed": "2026-12-23T01:45:32Z"
     }
   }
 }
