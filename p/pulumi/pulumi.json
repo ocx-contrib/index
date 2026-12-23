@@ -420,6 +420,10 @@
     "3.282": {
       "content": "sha256:9cc9defd826ca45e7096082dfe9fc522d45c6e203e13459ca2310e7dbfb7c782",
       "observed": "2026-12-20T16:09:54Z"
+    },
+    "3.283.0_20261223": {
+      "content": "sha256:6c9903e8dea69faa285cf50c479b63ffbab7feb9afa4aa0eb48e6ab4d8781fc9",
+      "observed": "2026-12-23T12:32:35Z"
     }
   }
 }
