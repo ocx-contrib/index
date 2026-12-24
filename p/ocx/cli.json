@@ -250,6 +250,11 @@
       "content": "sha256:22217296c498aa00c0d09b19aa7173a979019a04ddc0d1386e33548590188984",
       "observed": "2026-12-24T08:52:58Z",
       "ephemeral": true
+    },
+    "0.7.0-canary_20261222012739": {
+      "content": "sha256:3f01cdea4af2cf172bfa7466131e0ee29f573c24c9df6c174494b7518029d314",
+      "observed": "2026-12-24T11:45:46Z",
+      "ephemeral": true
     }
   }
 }
