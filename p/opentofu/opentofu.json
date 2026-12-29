@@ -45,16 +45,16 @@
       "observed": "2026-08-04T07:22:42Z"
     },
     "1.12": {
-      "content": "sha256:c7f57735449f4db9dacc54b60463fb3e4d3ad979fc44e07f76b61b2a7aad1240",
-      "observed": "2026-12-23T01:45:32Z"
+      "content": "sha256:e3682de6738a7286a5fe6aa7a4bb8e8bb3baba59bbff71f183220e26a02e53ae",
+      "observed": "2026-12-29T00:19:44Z"
     },
     "1": {
-      "content": "sha256:c7c02c6a19fc18215196ea0bb320c840e300860603d03b465c328b54d4118776",
-      "observed": "2026-12-23T01:45:32Z"
+      "content": "sha256:d6fe7d417ada04e6a2623baad326ef04fe9724dd8d920980dd3969d6ec3a814c",
+      "observed": "2026-12-29T00:19:44Z"
     },
     "latest": {
-      "content": "sha256:c7c02c6a19fc18215196ea0bb320c840e300860603d03b465c328b54d4118776",
-      "observed": "2026-12-23T01:45:32Z"
+      "content": "sha256:d6fe7d417ada04e6a2623baad326ef04fe9724dd8d920980dd3969d6ec3a814c",
+      "observed": "2026-12-29T00:19:44Z"
     },
     "1.12.2_20260804": {
       "content": "sha256:5ea931ec3bde5e6a19153f5a9bf45edbd860e3d0c1f0aa028304229f9309d4b8",
@@ -329,8 +329,8 @@
       "observed": "2026-09-30T20:14:40Z"
     },
     "1.13": {
-      "content": "sha256:c7c02c6a19fc18215196ea0bb320c840e300860603d03b465c328b54d4118776",
-      "observed": "2026-12-23T01:45:32Z"
+      "content": "sha256:d6fe7d417ada04e6a2623baad326ef04fe9724dd8d920980dd3969d6ec3a814c",
+      "observed": "2026-12-29T00:19:44Z"
     },
     "1.12.7_20261001": {
       "content": "sha256:016181cbe65366e9916a320b52106837ada8ec0e42b0d73396ea94d1ecb72a88",
@@ -467,6 +467,22 @@
     "1.13.13": {
       "content": "sha256:c7c02c6a19fc18215196ea0bb320c840e300860603d03b465c328b54d4118776",
       "observed": "2026-12-23T01:45:32Z"
+    },
+    "1.12.16_20261229": {
+      "content": "sha256:e3682de6738a7286a5fe6aa7a4bb8e8bb3baba59bbff71f183220e26a02e53ae",
+      "observed": "2026-12-29T00:19:44Z"
+    },
+    "1.12.16": {
+      "content": "sha256:e3682de6738a7286a5fe6aa7a4bb8e8bb3baba59bbff71f183220e26a02e53ae",
+      "observed": "2026-12-29T00:19:44Z"
+    },
+    "1.13.14_20261229": {
+      "content": "sha256:d6fe7d417ada04e6a2623baad326ef04fe9724dd8d920980dd3969d6ec3a814c",
+      "observed": "2026-12-29T00:19:44Z"
+    },
+    "1.13.14": {
+      "content": "sha256:d6fe7d417ada04e6a2623baad326ef04fe9724dd8d920980dd3969d6ec3a814c",
+      "observed": "2026-12-29T00:19:44Z"
     }
   }
 }
