@@ -436,6 +436,10 @@
     "3.283": {
       "content": "sha256:41ab2c7ffb3ca6a4d62fd9674033386ae16c9f4f18f17365b3a106bbca81cf75",
       "observed": "2026-12-24T03:16:13Z"
+    },
+    "3.284.0_20261230": {
+      "content": "sha256:bd15dc1dc42bd502d6cb3c5b7d030a27d4e07f7380ba05537eff40f93cb076f6",
+      "observed": "2026-12-30T03:45:54Z"
     }
   }
 }
