@@ -187,8 +187,8 @@
       "observed": "2026-11-15T22:46:22Z"
     },
     "0.7.0-canary": {
-      "content": "sha256:896a42046ba62ac6e27ad8ac2f8dcdf18820334fa6d0ef35a8ffe75f7b3cd881",
-      "observed": "2027-01-01T18:47:07Z",
+      "content": "sha256:27f7ebacffaa1bd2ba90ac64da95f50b1a9ad0cbe87a6ef920cff6e556121e01",
+      "observed": "2027-01-01T22:35:07Z",
       "ephemeral": true
     },
     "0.7.0-canary_20261231123201": {
@@ -219,6 +219,11 @@
     "0.7.0-canary_20270101182607": {
       "content": "sha256:896a42046ba62ac6e27ad8ac2f8dcdf18820334fa6d0ef35a8ffe75f7b3cd881",
       "observed": "2027-01-01T18:47:07Z",
+      "ephemeral": true
+    },
+    "0.7.0-canary_20270101221442": {
+      "content": "sha256:27f7ebacffaa1bd2ba90ac64da95f50b1a9ad0cbe87a6ef920cff6e556121e01",
+      "observed": "2027-01-01T22:35:07Z",
       "ephemeral": true
     }
   }
